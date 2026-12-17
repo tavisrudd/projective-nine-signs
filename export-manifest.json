@@ -1,5 +1,5 @@
 {
-  "content_sha256": "19a09e5103a97c2979ba7d29d749b419a714276be7fa3e8fb3df879e4e195caf",
+  "content_sha256": "33e0eda9313532475ea87f2bc817ae39c6ed7b23e5876b152c7a513b08a60743",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -53,17 +53,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "1887752018f8137106e95ba9e29b0e81ec46c53f430e6d8e8223d9da03787b7f",
+      "sha256": "9fe6ab9f683195dfc022a0bd6f224c782980896a1f7169730a7629b41b1189a7",
       "source_blob": null
     },
     {
-      "bytes": 6496,
+      "bytes": 6531,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "71371bfaba7e2838ebe40c65f3398f298b0e001119daf52790b066786adb6622",
-      "source_blob": "28a4191201d286e468bb463839d644dc9839a0f6"
+      "sha256": "7cb9e3cec19cb054c41544bb9aca717cab378c3315367db225480ee47ba424f8",
+      "source_blob": "08b28c773c031f3bb47860fbbd4d64095ce0a04f"
     },
     {
       "bytes": 2710,
@@ -120,76 +120,76 @@
       "source_blob": "a5f84c02132f649f28b527ccfd2c2cb6c68cef79"
     },
     {
-      "bytes": 152160,
+      "bytes": 176839,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "d27facdd0b606261fc5919894bbc4bf205a10be7453af5a2409b1992e99c7bd5",
-      "source_blob": "138e1fe0318f23958700eb389c60bef8cb3f94da"
+      "sha256": "18c26e05343e70c63d24eb579541cb6505b7760b84c9c002efeeb2d8edda42f0",
+      "source_blob": "4f10ca453b64fe2e590340b6343b48b6a5b94e9e"
     },
     {
-      "bytes": 348762,
+      "bytes": 351132,
       "mode": "100644",
       "path": "visual_proof/pages/page-2.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "06db18a0835b51b80df173ee19a2ca40ade82922521b15552f7b0d75aeab7585",
-      "source_blob": "cc5a3e6615ddab7f125e2bf5770ea615ada159f1"
+      "sha256": "2f45c8c658ee2be3811a3e475620b83504d3b663df3707e65d1a2b8aba31648d",
+      "source_blob": "4034f63f1128e19b6b101d845d29592787024104"
     },
     {
-      "bytes": 293543,
+      "bytes": 302544,
       "mode": "100644",
       "path": "visual_proof/pages/page-3.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "d790f0e48745e4a63b48762fcdfe6347db82d7d8b608e1fe17ebf64492faa3ae",
-      "source_blob": "ca15ab027540c64dd17fbe7cab4fdded54d384c4"
+      "sha256": "17451b5bb929e90cfd40fda89ef7d1e0a70fb7552fa3fc68f758f319aba30f6e",
+      "source_blob": "df5fa8fce3c177777dbe64ab35db55ae9b1a2399"
     },
     {
-      "bytes": 265223,
+      "bytes": 270081,
       "mode": "100644",
       "path": "visual_proof/pages/page-4.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "c8de1de1f6ce97276509caad2950ab82cea04843e04f8c4e2778dbf3a42afa8d",
-      "source_blob": "a64ac9c63a29089bac764cc4638f31893c7fa82f"
+      "sha256": "a6ef89cde9073ccef687e9a807ad5a185020ab15ec7b96b1224572852db7310b",
+      "source_blob": "d58c945c2ce1033c9e6227574a52c1ff82894845"
     },
     {
-      "bytes": 284460,
+      "bytes": 291315,
       "mode": "100644",
       "path": "visual_proof/pages/page-5.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "65a5160a7ab75a4923970e12a4278d2c9c436216ff3ed296d9deaa9e3a933e97",
-      "source_blob": "7235a90b22d8e9cde0086b3838d88147df6e27d5"
+      "sha256": "6b0b3fd7ee3df4bc2231a6dfb55a4d84e042063ca7a9d96e6ec97dbf8182ba0a",
+      "source_blob": "e2b2c97a928ad37c8dfd1485e8f3897ba9f02f5c"
     },
     {
-      "bytes": 284277,
+      "bytes": 290089,
       "mode": "100644",
       "path": "visual_proof/pages/page-6.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "61b0b95b538be5223e80109159a1b51fe79bd5f4967923876e6525157b08b675",
-      "source_blob": "f028bc0c2d61d65d0ddeb1582fda3037f01d522c"
+      "sha256": "1f842c5762a6f7222490abd09275b854d0542b2f1cb87b65dfb8c0241f342571",
+      "source_blob": "13d325e9580375f61be2af135607ee8035b21245"
     },
     {
-      "bytes": 688701,
+      "bytes": 689327,
       "mode": "100644",
       "path": "visual_proof/signs-guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "9bff7c4a2451c92b22940d73aaacc51641106b077f14992c853b4ed600052576",
-      "source_blob": "4ca7b866bd692fbfd2d9d954724c55f5718644dd"
+      "sha256": "faa789de2896505ba278536e930cbf3a3158571b08c8f9bb13dae4f5d75a1bcc",
+      "source_blob": "c675e5a94f9f6375bc70a503c9a118d9bdb911da"
     },
     {
-      "bytes": 16265,
+      "bytes": 16479,
       "mode": "100644",
       "path": "visual_proof/signs-guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "704f9bb7969b44f6f60532c7c83406e8eb7ed06bc554ad224ce1a48f9273684b",
-      "source_blob": "0034aabef8bebb173e41934d855dd58085408db9"
+      "sha256": "f40c8afe12a42fe596402e8f24f9a32e11b573c6b3e37d178d22e6ba38f652f8",
+      "source_blob": "910251856d4f69bfe44619f3ab0af2483938b320"
     }
   ],
   "github": "tavisrudd/projective-nine-signs",
