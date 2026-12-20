@@ -1,5 +1,5 @@
 {
-  "content_sha256": "33e0eda9313532475ea87f2bc817ae39c6ed7b23e5876b152c7a513b08a60743",
+  "content_sha256": "278c7e46c5316e52345aec411ecaf61bcefc010e0b2309bbda5014f4d14ac35b",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -53,7 +53,7 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "9fe6ab9f683195dfc022a0bd6f224c782980896a1f7169730a7629b41b1189a7",
+      "sha256": "0cd9ad4d001d8db2f98b519c896a8504c0c62b0b62fb0e86f5b6142000b1b64f",
       "source_blob": null
     },
     {
@@ -120,13 +120,13 @@
       "source_blob": "a5f84c02132f649f28b527ccfd2c2cb6c68cef79"
     },
     {
-      "bytes": 176839,
+      "bytes": 173464,
       "mode": "100644",
       "path": "visual_proof/pages/page-1.png",
       "rewrites": [],
       "role": "figure",
-      "sha256": "18c26e05343e70c63d24eb579541cb6505b7760b84c9c002efeeb2d8edda42f0",
-      "source_blob": "4f10ca453b64fe2e590340b6343b48b6a5b94e9e"
+      "sha256": "986af05a57ce40d5fa30688d80009ad4e4b2ce9d7a4156bd0eba500e0599fe37",
+      "source_blob": "e4210d918b762250094ea8c32b0ee2f2e19b4574"
     },
     {
       "bytes": 351132,
@@ -174,22 +174,22 @@
       "source_blob": "13d325e9580375f61be2af135607ee8035b21245"
     },
     {
-      "bytes": 689327,
+      "bytes": 689314,
       "mode": "100644",
       "path": "visual_proof/signs-guide.pdf",
       "rewrites": [],
       "role": "release-output",
-      "sha256": "faa789de2896505ba278536e930cbf3a3158571b08c8f9bb13dae4f5d75a1bcc",
-      "source_blob": "c675e5a94f9f6375bc70a503c9a118d9bdb911da"
+      "sha256": "9b20e7e71002fe9312e351f639798b301f027ca8a566b2bc97dc9a28b0ac4838",
+      "source_blob": "cebab919c0e8f914928b2bcb3e5ca17b1f3215be"
     },
     {
-      "bytes": 16479,
+      "bytes": 16489,
       "mode": "100644",
       "path": "visual_proof/signs-guide.tex",
       "rewrites": [],
       "role": "manuscript-source",
-      "sha256": "f40c8afe12a42fe596402e8f24f9a32e11b573c6b3e37d178d22e6ba38f652f8",
-      "source_blob": "910251856d4f69bfe44619f3ab0af2483938b320"
+      "sha256": "24c0a58078d9df6eb2c41fcd99d115733a84a7543c35f99167105a219b45ead9",
+      "source_blob": "7388c4dcc2d781b59837b639e69ffc11aa0b989d"
     }
   ],
   "github": "tavisrudd/projective-nine-signs",
