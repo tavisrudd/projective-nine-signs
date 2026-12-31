@@ -1,6 +1,6 @@
 # When Do Square Roots over Projective 9-Division Fields Retain Full Degree?
 
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25144046-blue.svg)](https://doi.org/10.5281/zenodo.25144046) · First public deposit 2026-12-13 ([10.5281/zenodo.25144047](https://doi.org/10.5281/zenodo.25144047))
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25144046-blue.svg)](https://doi.org/10.5281/zenodo.25144046) · Originally published 2026-12-13 ([10.5281/zenodo.25144047](https://doi.org/10.5281/zenodo.25144047))
 
 Tavis Rudd · Working notes · December 2026
 
@@ -107,7 +107,7 @@ AI-assisted material, and assumes responsibility for all content.
 
 ## Citation
 
-Tavis Rudd, *When Do Square Roots over Projective 9-Division Fields Retain Full Degree?*, working notes, December 2026.
+Tavis Rudd, *When Do Square Roots over Projective 9-Division Fields Retain Full Degree?*, working notes, December 2026, DOI [10.5281/zenodo.25144046](https://doi.org/10.5281/zenodo.25144046).
 
 ## License
 

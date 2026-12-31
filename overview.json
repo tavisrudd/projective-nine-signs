@@ -1,0 +1,81 @@
+{
+  "context": "For \\(j\\) other than 0 and 1728, the twelve roots of \\(x^3(x^3-24)^3=j(x^3-27)\\) generate the [projective 9-division field](term:nine-division-field) of an elliptic curve with invariant \\(j\\). Choose rational numbers \\(a\\neq0\\), called marks, for which \\(x=a\\) gives distinct finite values of \\(j\\) other than 0 and 1728. Take products of the quadratics \\(x^2+ax+a^2\\) and adjoin the square roots of their values at all twelve roots. For which choices is the degree of this extension as large as possible for all but finitely many rational \\(j\\)? [Hajir and Wong](source:hw) and [Krumm](source:krumm) reduce questions of this kind to rational points on curves. This paper finds the least genus of the curves that detect a [loss of degree](term:deficient-specialization). Over the rational numbers this gives a complete test on the marks.",
+  "results": [
+    [
+      "thm:rational",
+      "Over the rationals. After squares cancel, no product may leave one quadratic, and two may remain only with marks in ratio −1, −3 or −1/3."
+    ],
+    [
+      "thm:pairs",
+      "Over a number field. Losses are finite if at least three quadratics always remain, infinite if one can remain. For two, explicit genus-one curves decide."
+    ]
+  ],
+  "guides": [
+    {
+      "pdf": "visual_proof/signs-guide.pdf",
+      "text": "Visual guide"
+    }
+  ],
+  "matters": [
+    "The marks themselves matter, not only which quadratics enter each product. For \\((x^2+x+1)(x^2+bx+b^2)\\) the degree falls short infinitely often when \\(b=2\\), and only finitely often when \\(b=-1\\).",
+    "A loss can come from a relation among several roots, none of them rational, and a test at one root would not show it. [The bound on the genus](result:thm:genus) covers these relations too. It grows with the [minimum distance](term:minimum-distance) of the products.",
+    "The test also tells how many independent products one can keep. For six positive marks the largest number is three. For six marks in three opposite pairs [it is four](result:cor:matching)."
+  ],
+  "figure": {
+    "title": "Which products keep the full degree?",
+    "text": "Compare the marks \\(4,5,1,2\\) with \\(4,5,1,-1\\). Each row of dots is a product, and a filled dot means that the quadratic with that mark is in it. Multiplying the two rows cancels the quadratics they share and leaves the last two marks, so the ratio of these two decides. Click the dots to change the products. The panel shows the [minimum distance](term:minimum-distance) and, when two quadratics remain, the cubic curve whose rank is tested."
+  },
+  "sources": {
+    "hw": {
+      "url": "https://doi.org/10.5802/aif.2208",
+      "title": "Specializations of one-parameter families of polynomials",
+      "citation": "F. Hajir and S. Wong, Annales de l'Institut Fourier 56 (2006), 1127–1163",
+      "text": "Gives conditions under which a family of polynomials over a number field becomes reducible for only finitely many values of its parameter."
+    },
+    "krumm": {
+      "url": "https://arxiv.org/abs/1805.11152",
+      "title": "A finiteness theorem for specializations of dynatomic polynomials",
+      "citation": "D. Krumm, Algebra & Number Theory 13 (2019), 963–993",
+      "text": "Lemma 2.1 shows that the Galois group drops for only finitely many rational values when certain quotient curves all have genus greater than one."
+    }
+  },
+  "terms": {
+    "nine-division-field": {
+      "title": "Projective 9-division field",
+      "text": "An elliptic curve has twelve cyclic subgroups of order nine over an algebraically closed field of characteristic zero. The smallest field over which each of them is defined is the projective 9-division field. For \\(j\\) other than 0 and 1728 it depends only on \\(j\\). The twelve roots \\(x\\) correspond to the twelve subgroups. Roots with the same cube form a triple, and there are four triples.",
+      "pictures": [],
+      "more": {
+        "text": "Lemma 2.1 in the paper",
+        "url": "https://tavisrudd.github.io/projective-nine-signs/main.pdf#page=3"
+      }
+    },
+    "deficient-specialization": {
+      "title": "Loss of degree",
+      "text": "In each triple the three values of a product multiply to a square. For \\(r\\) independent products the degree over the projective 9-division field is therefore at most \\(2^{8r}\\). The paper calls \\(j\\) deficient when the degree is smaller. The deficient \\(j\\) are the images of the rational points on finitely many curves, each of which misses some change of sign.",
+      "pictures": [],
+      "more": {
+        "text": "Lemma 2.4 in the paper",
+        "url": "https://tavisrudd.github.io/projective-nine-signs/main.pdf#page=5"
+      }
+    },
+    "minimum-distance": {
+      "title": "Minimum distance",
+      "text": "Write each product as a row of zeros and ones that shows which quadratics it contains. Multiplying products adds their rows modulo two, because squares cancel. The minimum distance \\(\\delta\\) is the least number of ones in a nonzero row obtained in this way. When \\(\\delta\\ge2\\), the least genus of a curve that detects a loss of degree is \\(\\delta-1\\).",
+      "pictures": [],
+      "more": {
+        "text": "Theorem 2.3 in the paper",
+        "url": "https://tavisrudd.github.io/projective-nine-signs/main.pdf#page=5"
+      }
+    }
+  },
+  "related": [
+    {
+      "paper": "sym5-griffiths-exceptional",
+      "relation": "Finds the possible sign changes for one double cover of the same modular curve. The present paper extends the argument to spaces of products."
+    },
+    {
+      "paper": "sym5-griffiths-density",
+      "relation": "Contains the coordinate on the modular curve of level three from which the one used here is obtained."
+    }
+  ]
+}

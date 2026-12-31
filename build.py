@@ -14,6 +14,8 @@ with tempfile.TemporaryDirectory() as directory:
     root = Path(directory)
     shutil.copy("main.tex", root)
     shutil.copy("geometry.tex", root)
+    if Path("reader-annotations.tex").is_file():
+        shutil.copy("reader-annotations.tex", root)
     for _ in range(3):
         subprocess.run(["pdflatex", "-halt-on-error", "-interaction=nonstopmode",
                         "main.tex"], cwd=root, check=True)

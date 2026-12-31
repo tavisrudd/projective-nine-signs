@@ -1,0 +1,18 @@
+.nine-signs .p9-matrix{margin:.55em 0;overflow-x:auto}
+.nine-signs .p9-dot{min-width:2.2em}
+.nine-signs .p9-dot.on{color:var(--rust)}
+.nine-signs .p9-words{margin:.45em 0;color:var(--muted);text-align:center}
+.nine-signs .p9-metrics{display:flex;flex-wrap:wrap;justify-content:center;gap:.4em 1.2em;margin:.45em 0}
+.nine-signs .p9-detail{margin:.45em 0;text-align:center}
+.nine-signs .p9-pair{margin:.35em 0;padding:.3em .45em;border-top:1px solid var(--rule)}
+.nine-signs #bipartite{max-width:28em;margin:.5em auto;background:transparent}
+.nine-signs #bipartite .p9-col{fill:var(--muted)}
+.nine-signs #bipartite .p9-sub{font-size:var(--svg-small)}
+.nine-signs #bipartite .p9-node rect{fill:var(--wash);stroke:var(--muted);stroke-width:1.2}
+.nine-signs #bipartite .p9-node.active rect{fill:var(--blue);stroke:var(--blue)}
+#reader .nine-signs #bipartite .p9-node.active text:not(.p9-mult){fill:var(--paper)}
+.nine-signs #bipartite .p9-mult{fill:var(--rust)}
+.nine-signs #bipartite .p9-pt rect{fill:var(--wash);stroke:var(--rule);stroke-width:1.1}
+.nine-signs #bipartite .p9-pt.hit rect{stroke:var(--rust);stroke-width:1.8}
+.nine-signs #bipartite .p9-outward{fill:none;stroke:var(--blue);stroke-width:2}
+.nine-signs #bipartite .p9-return{fill:none;stroke:var(--rust);stroke-width:1.3;stroke-dasharray:4 3}

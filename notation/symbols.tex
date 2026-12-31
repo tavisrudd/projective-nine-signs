@@ -1,0 +1,786 @@
+% Scoped notation definitions for projective-nine-signs.
+
+% ---- Abstract (paper-start) ----
+\ReaderSymbol{paper-start}{X_0}
+  {Modular curve}{Algebraic curve}
+  {In $X_0(9)$, the modular curve parametrizing elliptic curves with a cyclic subgroup of order nine; $X_0(3)$ is the corresponding level-three quotient.}
+  {}{lem:modular}
+\ReaderSymbol{paper-start}{x}
+  {Modular coordinate}{Coordinate on $X_0(9)$}
+  {The Hauptmodul on $X_0(9)$ whose twelve values above $j$ are the roots of $x^3(x^3-24)^3=j(x^3-27)$.}
+  {}{sec:intro}
+\ReaderSymbol{paper-start}{a}
+  {Mark}{Nonzero scalar}
+  {A nonzero rational mark defining the quadratic factor $x^2+ax+a^2$, with finite modular image away from $0,1728$.}
+  {}{subsec:products}
+\ReaderSymbol{paper-start}{j}
+  {Modular invariant}{Parameter in $K$}
+  {The $j$-invariant of an elliptic curve, taken outside $0,1728$ and the marked values $J(a_i)$.}
+  {}{subsec:products}
+\ReaderSymbol{paper-start}{r}
+  {Product dimension}{Positive integer}
+  {The dimension over $\F_2$ of the binary space $C$ of products modulo squares. The generic relative degree is $2^{8r}$.}
+  {}{subsec:products}
+\ReaderSymbol{paper-start}{\delta}
+  {Minimum distance}{Positive integer}
+  {The smallest Hamming weight of a nonzero word in $C\subseteq\F_2^n$. For $\delta\ge2$, the least detecting genus is $\delta-1$.}
+  {}{subsec:products}
+
+% ---- Section 1: Twelve roots and eight signs (sec:intro) ----
+\ReaderUse{sec:intro}{paper-start}{X_0}
+\ReaderUse{sec:intro}{paper-start}{x}
+\ReaderUse{sec:intro}{paper-start}{j}
+\ReaderUse{sec:intro}{paper-start}{r}
+\ReaderUse{sec:intro}{paper-start}{\delta}
+\ReaderSymbol{sec:intro}{a}
+  {Mark}{Nonzero scalar}
+  {A nonzero mark in $K$ (or $\Q$ in the opening example) defining the quadratic factor $q_a(x)=x^2+ax+a^2$, with finite modular image away from $0,1728$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{\Q}
+  {Rational numbers}{Field}
+  {The field of rational numbers.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{b}
+  {Second mark}{Rational scalar}
+  {The second nonzero mark in the opening pair $(x^2+x+1)(x^2+bx+b^2)$, compared at $b=2$ and $b=-1$.}
+  {}{sec:intro}
+\ReaderSymbol{sec:intro}{u}
+  {Common cube}{Coordinate on a triple}
+  {The common value $x^3=u$ shared by all three roots in a triple above $X_0(3)$.}
+  {}{eq:triple}
+\ReaderSymbol{sec:intro}{y}
+  {Radical coordinate}{Affine coordinate}
+  {The vertical coordinate on the double-cover curves $y^2=F_c(x)$ and $y^2=-3F_c(x)$.}
+  {}{thm:pairs}
+\ReaderSymbol{sec:intro}{K}
+  {Base number field}{Number field}
+  {The fixed number field over which the marks $a_i$ and the specialization parameter $j$ are taken.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{w}
+  {Level-three coordinate}{Coordinate on $X_0(3)$}
+  {Defined by $w=x^3-27$; it records the triple of roots on $X_0(9)$ and maps to $j=J(x)$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{J}
+  {Modular map}{Rational function}
+  {The degree-twelve map $J(x)=(w+27)(w+3)^3/w$ from $X_0(9)$ to the $j$-line, where $w=x^3-27$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{q_a}
+  {Marked quadratic}{Polynomial}
+  {The quadratic polynomial $q_a(x)=x^2+ax+a^2$ attached to a nonzero mark $a$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{n}
+  {Number of marks}{Positive integer}
+  {The count of chosen nonzero marks $a_1,\ldots,a_n\in K$ with pairwise distinct finite images $J(a_i)\notin\{0,1728\}$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{i}
+  {Mark index}{Index in $\{1,\ldots,n\}$}
+  {Indexes the chosen marks $a_i$, their quadratics $q_{a_i}$, and the coordinates of binary words $c\in\F_2^n$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{k}
+  {Second mark index}{Index in $\{1,\ldots,n\}$}
+  {A second mark index distinct from $i$ in a weight-two word $e_i+e_k\in C$.}
+  {}{thm:rational}
+\ReaderSymbol{sec:intro}{a_i}
+  {Indexed mark}{Element of $K^\times$}
+  {The $i$th chosen nonzero mark in $K$.}
+  {}{subsec:products}
+\ReaderAlias{sec:intro}{a_i}{a_k}
+\ReaderSymbol{sec:intro}{q_{a_i}}
+  {Indexed marked quadratic}{Polynomial}
+  {The quadratic factor $x^2+a_i x+a_i^2$ for the $i$th mark $a_i$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{\F_2^n}
+  {Binary coordinate space}{Vector space over $\F_2$}
+  {The $n$-dimensional vector space over $\F_2$ whose vectors select subsets of the $n$ marked quadratics.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{c}
+  {Binary word}{Vector in $\F_2^n$}
+  {A binary vector selecting the product $F_c(x)=\prod_{i:c_i=1}q_{a_i}(x)$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{c_i}
+  {Word coordinate}{Bit in $\F_2$}
+  {The $i$th coordinate of a binary word $c\in\F_2^n$; it equals $1$ when $q_{a_i}(x)$ appears in $F_c(x)$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{F_c}
+  {Selected product}{Polynomial}
+  {The product $\prod_{i:c_i=1}q_{a_i}(x)$ of marked quadratics selected by the word $c\in\F_2^n$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{C}
+  {Product code}{Subspace of $\F_2^n$}
+  {A nonzero $r$-dimensional $\F_2$-subspace of $\F_2^n$ representing the chosen products modulo squares.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{L_j}
+  {Projective 9-division field}{Galois extension of $K$}
+  {The splitting field of $J(x)=j$ over $K$, equal to the projective $9$-division field of an elliptic curve of invariant $j$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{E_j}
+  {Radical extension}{Galois extension of $L_j$}
+  {The field obtained by adjoining to $L_j$ the square roots of $F_c(x)$ for a basis of $C$ and all twelve roots $x$.}
+  {}{subsec:products}
+\ReaderSymbol{sec:intro}{e_i}
+  {Standard basis vector}{Vector in $\F_2^n$}
+  {The $i$th standard coordinate vector of $\F_2^n$, selecting the single quadratic $q_{a_i}(x)$.}
+  {}{thm:rational}
+\ReaderAlias{sec:intro}{e_i}{e_k}
+\ReaderSymbol{sec:intro}{Y_c}
+  {Untwisted quartic}{Smooth projective curve}
+  {The smooth projective model of $y^2=F_c(x)$ for a word $c$ of weight two.}
+  {}{thm:pairs}
+\ReaderSymbol{sec:intro}{Y'_c}
+  {Twisted quartic}{Smooth projective curve}
+  {The smooth projective model of $y^2=-3F_c(x)$ for a word $c$ of weight two.}
+  {}{thm:pairs}
+
+% ---- Section 2: Which curves detect a loss of degree? (sec:loss) ----
+\ReaderUse{sec:loss}{paper-start}{X_0}
+\ReaderUse{sec:loss}{paper-start}{x}
+\ReaderUse{sec:loss}{paper-start}{r}
+\ReaderUse{sec:loss}{paper-start}{\delta}
+\ReaderSymbol{sec:loss}{j}
+  {Modular parameter}{Indeterminate or scalar in $K$}
+  {First an indeterminate over $K$ giving the function field $K(j)$ and the $j$-line $\PP^1_j$, then specialized to an allowed invariant in $K$.}
+  {}{subsec:positions}
+\ReaderUse{sec:loss}{sec:intro}{\Q}
+\ReaderUse{sec:loss}{sec:intro}{K}
+\ReaderUse{sec:loss}{sec:intro}{w}
+\ReaderUse{sec:loss}{sec:intro}{J}
+\ReaderUse{sec:loss}{sec:intro}{i}
+\ReaderUse{sec:loss}{sec:intro}{a_i}
+\ReaderUse{sec:loss}{sec:intro}{q_{a_i}}
+\ReaderUse{sec:loss}{sec:intro}{c}
+\ReaderUse{sec:loss}{sec:intro}{c_i}
+\ReaderUse{sec:loss}{sec:intro}{F_c}
+\ReaderUse{sec:loss}{sec:intro}{C}
+\ReaderUse{sec:loss}{sec:intro}{y}
+\ReaderSymbol{sec:loss}{L}
+  {Generic splitting field}{Function field}
+  {The splitting field of $J(x)=j$ over $K(j)$ with $j$ an indeterminate.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\zeta_3}
+  {Primitive cube root of unity}{Algebraic number}
+  {A fixed primitive cube root of unity; $K(\zeta_3)$ is the constant field of $L/K(j)$ and $E/K(j)$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\Z}
+  {Integers}{Ring}
+  {The ring of rational integers, used in the congruence rings $\Z/9$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\PSL_2}
+  {Projective special linear group}{Group functor}
+  {The image of $\SL_2$ in $\PGL_2$, giving the geometric modular Galois group $G^+=\PSL_2(\Z/9)$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\PGL_2}
+  {Projective general linear group}{Group functor}
+  {The quotient of $\GL_2$ by scalar matrices, giving the arithmetic modular Galois group when $\zeta_3\notin K$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\GL_2}
+  {General linear group}{Group functor}
+  {The group of invertible $2\times 2$ matrices.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\SL_2}
+  {Special linear group}{Group functor}
+  {The group of $2\times 2$ matrices of determinant one.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{G^+}
+  {Geometric modular group}{Subgroup of $G$}
+  {The geometric Galois group $\PSL_2(\Z/9)$ of $L/K(j)$, of order $324$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{G}
+  {Arithmetic modular group}{Galois group}
+  {The arithmetic Galois group of $L/K(j)$: $\PGL_2(\Z/9)$ if $\zeta_3\notin K$ and $G^+$ if $\zeta_3\in K$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{S}
+  {Order-two generator}{Element of $G^+$}
+  {The projective class of $(u,v)\mapsto(-v,u)$, generating geometric inertia of order $2$ at $j=1728$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{T}
+  {Order-nine generator}{Element of $G^+$}
+  {The projective class of $(u,v)\mapsto(u+v,v)$, generating geometric inertia of order $9$ at $j=\infty$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{u}
+  {Column coordinate / common cube}{Coordinate}
+  {In $S(u,v)$ and $T(u,v)$, the first column coordinate; on a triple of positions, the common cube $x^3=u$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{v}
+  {Second column coordinate}{Coordinate}
+  {The second entry in a column vector $(u,v)$ acted on by $S$ and $T$.}
+  {}{subsec:positions}
+\ReaderSymbol{sec:loss}{\F_3^2}
+  {Mod-three plane}{Vector space over $\F_3$}
+  {The reduction of $(\Z/9)^2$ modulo $3$; its four lines correspond to the four triples of positions.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{\F_3}
+  {Field of three elements}{Finite field}
+  {The prime field with three elements.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{j_0}
+  {Specialized j-invariant}{Element of $K$}
+  {A fixed allowed specialization value in $K$ away from $0,1728$ and the marked values $J(a_i)$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{L_{j_0}}
+  {Specialized 9-division field}{Galois extension of $K$}
+  {The projective $9$-division field of an elliptic curve over $K$ of invariant $j_0$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{E_{j_0}}
+  {Specialized radical field}{Galois extension of $L_{j_0}$}
+  {The field obtained by adjoining the chosen square roots at the twelve positions above $j_0$.}
+  {}{lem:loss}
+\ReaderSymbol{sec:loss}{h}
+  {Auxiliary modular parameter}{Coordinate on $X_0(9)$}
+  {The parameter from \cite[Lemma~6.1(4)]{exceptional}, shifted by $x=h+3$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{X}
+  {Modular curve X(1)}{Algebraic curve}
+  {In $X(1)$, the $j$-line (modular curve of level one).}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{t}
+  {Fricke coordinate}{Coordinate on $X_0(3)$}
+  {The level-three coordinate from \cite[Lemma~3.4]{density}, related to $w$ by $w=729/t$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{R}
+  {Reduction kernel}{Normal subgroup of $G^+$}
+  {The kernel of reduction modulo $3$ in $\PGL_2(\Z/9)$, of order $27$, with elements $I+3A$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{I}
+  {Identity matrix}{$2\times 2$ matrix}
+  {The $2\times 2$ identity matrix in $I+3A$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{A}
+  {Trace-zero matrix}{$2\times 2$ matrix over $\F_3$}
+  {The unique trace-zero matrix over $\F_3$ representing an element $I+3A\in R$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{S_4}
+  {Symmetric group on four letters}{Finite group}
+  {The faithful action of $\PGL_2(\F_3)$ on the four lines in $\F_3^2$, of order $24$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{A_4}
+  {Alternating group on four letters}{Finite group}
+  {The faithful action of $\PSL_2(\F_3)$ on the four lines in $\F_3^2$, of order $12$.}
+  {}{lem:modular}
+\ReaderSymbol{sec:loss}{c^{(b)}}
+  {Basis word}{Vector in $C$}
+  {The $b$th row of the chosen generator matrix of $C\subseteq\F_2^n$.}
+  {}{subsec:signs}
+\ReaderAlias{sec:loss}{c^{(b)}}{c^{(1)},c^{(r)}}
+\ReaderSymbol{sec:loss}{c_i^{(b)}}
+  {Generator matrix entry}{Bit in $\F_2$}
+  {The $i$th coordinate of the $b$th basis word $c^{(b)}$.}
+  {}{eq:word-radical}
+\ReaderSymbol{sec:loss}{b}
+  {Basis index}{Index in $\{1,\ldots,r\}$}
+  {Indexes the basis words $c^{(1)},\ldots,c^{(r)}$ of the product space $C$.}
+  {}{eq:word-radical}
+\ReaderSymbol{sec:loss}{V}
+  {Column space}{Vector space $\F_2^r$}
+  {The space $\F_2^r$ containing the columns $v_i$ of the generator matrix of $C$.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{\F_2^r}
+  {Binary r-space}{Vector space over $\F_2$}
+  {The $r$-dimensional binary vector space identified with $V$.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{\F_2}
+  {Field of two elements}{Finite field}
+  {The prime field with two elements, used for sign vectors and binary words.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{v_i}
+  {Generator column}{Vector in $V$}
+  {The $i$th column of the generator matrix of $C$, recording which basis products include $q_{a_i}$.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{E}
+  {Generic radical field}{Function field}
+  {The extension of $L$ obtained by adjoining the square roots of the basis products at all twelve positions.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{y_c}
+  {Oriented radical}{Element of $E$}
+  {The labelled square root $y_c(x)$ of $F_c(x)$ satisfying the triple product orientation \eqref{eq:orientation}.}
+  {}{eq:orientation}
+\ReaderAlias{sec:loss}{y_c}{y_{c^{(b)}}}
+\ReaderSymbol{sec:loss}{\ell}
+  {Line modulo three}{Line in $\F_3^2$}
+  {One of the four lines in $\F_3^2$, corresponding to a triple of positions.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{M_\ell}
+  {Triple sign plane}{Subspace of $\F_2^3$}
+  {The $2$-dimensional binary space of even-weight sign changes on the three lifts of the line $\ell$.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{M}
+  {Full sign module}{Vector space over $\F_2$}
+  {The direct sum $\bigoplus_\ell M_\ell\simeq\F_2^8$ of even sign changes across all four triples.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{W}
+  {Radical Galois kernel}{Vector space $M\otimes_{\F_2} V$}
+  {The kernel $\Gal(E/L)=M\otimes_{\F_2}V$ of size $2^{8r}$, recording an even sign pattern on each triple in each row.}
+  {}{subsec:signs}
+\ReaderSymbol{sec:loss}{\Gamma}
+  {Arithmetic Galois group}{Semidirect product $W\rtimes G$}
+  {The arithmetic Galois group $\Gal(E/K(j))=W\rtimes G$.}
+  {}{lem:signs}
+\ReaderSymbol{sec:loss}{\Gamma^+}
+  {Geometric Galois group}{Semidirect product $W\rtimes G^+$}
+  {The geometric Galois group $W\rtimes G^+$ of $E/K(\zeta_3,j)$.}
+  {}{lem:signs}
+\ReaderSymbol{sec:loss}{e}
+  {Sign flip}{Nonzero vector in $M_\ell$}
+  {A nonzero vector in $M_\ell$ changing two signs on a triple and fixing the third (omitted) position.}
+  {}{lem:signs}
+\ReaderSymbol{sec:loss}{g}
+  {Modular permutation / genus}{Element of $G$ or integer}
+  {In $gx$, an element of $G$ permuting positions; in $g(X_H)$, the genus of the quotient curve $X_H$.}
+  {}{lem:signs}
+\ReaderSymbol{sec:loss}{\lambda_b}
+  {Word combination bit}{Bit in $\F_2$}
+  {The coefficient of the basis word $c^{(b)}$ in $c=\sum_b\lambda_b c^{(b)}$.}
+  {}{eq:word-radical}
+\ReaderSymbol{sec:loss}{\lambda}
+  {Sign functional}{Element of $V^*$}
+  {The linear functional $(\lambda_b)_b$ on $V$ reading the sign of $y_c(x)$ at a fixed position.}
+  {}{eq:word-radical}
+\ReaderSymbol{sec:loss}{h_i}
+  {Integer multiplicity}{Nonnegative integer}
+  {The integer sum $\sum_b\lambda_b c_i^{(b)}$ counting how many chosen basis words contain $q_{a_i}$.}
+  {}{eq:word-radical}
+\ReaderSymbol{sec:loss}{H}
+  {Detecting subgroup}{Subgroup of $\Gamma$}
+  {A subgroup of $\Gamma$ mapping onto $G/G^+$ with $N=H\cap W\subsetneq W$, corresponding to a quotient curve $X_H$.}
+  {}{eq:loss-subgroups}
+\ReaderSymbol{sec:loss}{X_H}
+  {Quotient curve}{Smooth projective curve}
+  {The smooth projective curve over $K$ with function field $E^H$.}
+  {}{subsec:quotients}
+\ReaderSymbol{sec:loss}{E^H}
+  {Fixed field}{Function field}
+  {The subfield of $E$ fixed by the subgroup $H\le\Gamma$.}
+  {}{subsec:quotients}
+\ReaderSymbol{sec:loss}{\pi_H}
+  {Quotient cover map}{Morphism $X_H\to\PP^1_j$}
+  {The finite morphism from $X_H$ to the $j$-line induced by $K(j)\subseteq E^H$.}
+  {}{subsec:quotients}
+\ReaderSymbol{sec:loss}{\PP^1_j}
+  {The j-line}{Projective line}
+  {The projective line with coordinate $j$.}
+  {}{subsec:quotients}
+\ReaderSymbol{sec:loss}{N}
+  {Sign subgroup}{Subgroup $H\cap W$}
+  {The intersection $H\cap W$, proper in $W$ so that $X_H$ detects a loss of signs.}
+  {}{eq:loss-subgroups}
+\ReaderSymbol{sec:loss}{D}
+  {Decomposition group}{Subgroup of $\Gamma$}
+  {The decomposition group of a place of $E$ above an unramified specialization $j_0\in K$.}
+  {}{lem:loss}
+\ReaderSymbol{sec:loss}{\Gal}
+  {Galois group}{Group functor}
+  {The Galois group of a field extension.}
+  {}{lem:loss}
+
+% ---- Section 3: Distance and the least genus (sec:genus) ----
+\ReaderUse{sec:genus}{paper-start}{x}
+\ReaderUse{sec:genus}{paper-start}{\delta}
+\ReaderUse{sec:genus}{sec:intro}{K}
+\ReaderUse{sec:genus}{sec:intro}{J}
+\ReaderUse{sec:genus}{sec:intro}{n}
+\ReaderUse{sec:genus}{sec:intro}{i}
+\ReaderUse{sec:genus}{sec:intro}{a_i}
+\ReaderUse{sec:genus}{sec:intro}{c}
+\ReaderUse{sec:genus}{sec:intro}{F_c}
+\ReaderUse{sec:genus}{sec:intro}{C}
+\ReaderUse{sec:genus}{sec:loss}{G}
+\ReaderUse{sec:genus}{sec:loss}{S}
+\ReaderUse{sec:genus}{sec:loss}{T}
+\ReaderUse{sec:genus}{sec:loss}{\F_3}
+\ReaderUse{sec:genus}{sec:loss}{S_4}
+\ReaderUse{sec:genus}{sec:loss}{A_4}
+\ReaderUse{sec:genus}{sec:loss}{V}
+\ReaderUse{sec:genus}{sec:loss}{\F_2}
+\ReaderUse{sec:genus}{sec:loss}{v_i}
+\ReaderUse{sec:genus}{sec:loss}{y_c}
+\ReaderUse{sec:genus}{sec:loss}{\ell}
+\ReaderUse{sec:genus}{sec:loss}{M_\ell}
+\ReaderUse{sec:genus}{sec:loss}{M}
+\ReaderUse{sec:genus}{sec:loss}{W}
+\ReaderUse{sec:genus}{sec:loss}{\Gamma}
+\ReaderUse{sec:genus}{sec:loss}{e}
+\ReaderUse{sec:genus}{sec:loss}{\lambda}
+\ReaderUse{sec:genus}{sec:loss}{H}
+\ReaderUse{sec:genus}{sec:loss}{X_H}
+\ReaderUse{sec:genus}{sec:loss}{\PP^1_j}
+\ReaderUse{sec:genus}{sec:loss}{N}
+\ReaderSymbol{sec:genus}{P}
+  {Modular image of H}{Subgroup of $G$}
+  {The image of $H$ under the projection $\Gamma=W\rtimes G\to G$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{d}
+  {Modular index}{Positive integer}
+  {The index $[G:P]$ of the modular image $P$ in $G$, equal to the degree of $B_0\to\PP^1_j$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{m}
+  {Sign index}{Power of two}
+  {The index $[W:N]\ge2$, equal to the degree of the sign cover $X_H\to B_0$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{B_0}
+  {Intermediate modular curve}{Smooth projective curve}
+  {The quotient curve $X_{W\rtimes P}$ sitting between $X_H$ and $\PP^1_j$.}
+  {}{subsec:counting}
+\ReaderAlias{sec:genus}{B_0}{X_{W\rtimes P}}
+\ReaderSymbol{sec:genus}{\overline K}
+  {Algebraic closure}{Field}
+  {An algebraic closure of the base number field $K$, over which geometric ramification is computed.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{g}
+  {Coset representative / genus}{Element of $G$ or integer}
+  {In $gP$ or $gA_i$, an element of $G$ indexing a coset; in $g(X_H)$ and $g(B_0)$, the genus of a curve.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{\sigma}
+  {Inertia generator}{Element of $\Gamma^+$}
+  {A geometric inertia generator acting on the cosets $G/P$ and on the fibres of $X_H\to B_0$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{b}
+  {Base cycle length}{Positive integer}
+  {The length of a cycle of the inertia generator $\sigma$ on the base cosets $G/P$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{a}
+  {Return cycle length or F_3 shift}{Integer or element of $\F_3$}
+  {In the deficit formula, the length of a return cycle of $\sigma^b$ on a fibre; in $(3a,1)$, a coordinate in $\F_3$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{A_i}
+  {Active flips for mark i}{Subset of flips}
+  {The set of flips $e$ for which $e\otimes v_i\notin N$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{r_i}
+  {Active flip count}{Nonnegative integer}
+  {The cardinality $|A_i|$ of flips active for mark $i$ at the identity coset.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{k_i}
+  {Active cosets per flip}{Nonnegative integer}
+  {The number of cosets of $G/P$ at which each flip is active for mark $i$, satisfying $12k_i=dr_i$.}
+  {}{eq:flip-count}
+\ReaderSymbol{sec:genus}{s}
+  {Total active count}{Nonnegative integer}
+  {The sum $s=\sum_{i=1}^n k_i$ measuring total ramification from the marked values $J(a_i)$.}
+  {}{eq:flip-count}
+\ReaderSymbol{sec:genus}{R_{\mathrm{mod}}}
+  {Modular relative ramification}{Nonnegative integer}
+  {The total relative ramification of $X_H\to B_0$ lying over the modular branch values $0,1728,\infty$.}
+  {}{eq:relative-genus}
+\ReaderSymbol{sec:genus}{V^*}
+  {Dual column space}{Vector space $\Hom_{\F_2}(V,\F_2)$}
+  {The dual space of linear functionals on $V$; evaluating $\lambda\in V^*$ on the columns $v_i$ produces a word in $C$.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{\Hom_{\F_2}}
+  {Linear maps over F_2}{Vector space}
+  {The space of $\F_2$-linear maps between binary vector spaces.}
+  {}{subsec:counting}
+\ReaderSymbol{sec:genus}{z}
+  {Characteristic variable}{Indeterminate}
+  {The polynomial variable in the characteristic polynomial $z^2-z+1$ of $ST$.}
+  {}{lem:one-coset}
+
+% ---- Section 4: The genus-one quotients (sec:equality) ----
+\ReaderUse{sec:equality}{paper-start}{x}
+\ReaderUse{sec:equality}{paper-start}{j}
+\ReaderUse{sec:equality}{paper-start}{\delta}
+\ReaderUse{sec:equality}{sec:intro}{K}
+\ReaderUse{sec:equality}{sec:intro}{w}
+\ReaderUse{sec:equality}{sec:intro}{J}
+\ReaderUse{sec:equality}{sec:intro}{i}
+\ReaderUse{sec:equality}{sec:intro}{k}
+\ReaderUse{sec:equality}{sec:intro}{a_i}
+\ReaderUse{sec:equality}{sec:intro}{q_{a_i}}
+\ReaderUse{sec:equality}{sec:intro}{c}
+\ReaderUse{sec:equality}{sec:intro}{F_c}
+\ReaderUse{sec:equality}{sec:intro}{C}
+\ReaderUse{sec:equality}{sec:intro}{L_j}
+\ReaderUse{sec:equality}{sec:intro}{E_j}
+\ReaderUse{sec:equality}{sec:intro}{e_i}
+\ReaderUse{sec:equality}{sec:intro}{Y_c}
+\ReaderUse{sec:equality}{sec:intro}{Y'_c}
+\ReaderUse{sec:equality}{sec:intro}{y}
+\ReaderUse{sec:equality}{sec:loss}{\zeta_3}
+\ReaderUse{sec:equality}{sec:loss}{G^+}
+\ReaderUse{sec:equality}{sec:loss}{G}
+\ReaderUse{sec:equality}{sec:loss}{S}
+\ReaderUse{sec:equality}{sec:loss}{T}
+\ReaderUse{sec:equality}{sec:loss}{R}
+\ReaderUse{sec:equality}{sec:loss}{V}
+\ReaderUse{sec:equality}{sec:loss}{\F_2}
+\ReaderUse{sec:equality}{sec:loss}{y_c}
+\ReaderUse{sec:equality}{sec:loss}{\ell}
+\ReaderUse{sec:equality}{sec:loss}{M_\ell}
+\ReaderUse{sec:equality}{sec:loss}{M}
+\ReaderUse{sec:equality}{sec:loss}{W}
+\ReaderUse{sec:equality}{sec:loss}{\Gamma}
+\ReaderUse{sec:equality}{sec:loss}{e}
+\ReaderUse{sec:equality}{sec:loss}{\lambda}
+\ReaderUse{sec:equality}{sec:loss}{H}
+\ReaderUse{sec:equality}{sec:loss}{X_H}
+\ReaderUse{sec:equality}{sec:loss}{N}
+\ReaderUse{sec:equality}{sec:loss}{\Gal}
+\ReaderUse{sec:equality}{sec:genus}{P}
+\ReaderUse{sec:equality}{sec:genus}{d}
+\ReaderUse{sec:equality}{sec:genus}{m}
+\ReaderUse{sec:equality}{sec:genus}{B_0}
+\ReaderUse{sec:equality}{sec:genus}{g}
+\ReaderUse{sec:equality}{sec:genus}{A_i}
+\ReaderAlias{sec:equality}{A_i}{A_k}
+\ReaderUse{sec:equality}{sec:genus}{r_i}
+\ReaderUse{sec:equality}{sec:genus}{k_i}
+\ReaderUse{sec:equality}{sec:genus}{s}
+\ReaderUse{sec:equality}{sec:genus}{R_{\mathrm{mod}}}
+\ReaderUse{sec:equality}{sec:genus}{V^*}
+\ReaderSymbol{sec:equality}{z}
+  {Characteristic variable}{Indeterminate}
+  {The polynomial variable in $z^2+1$, the characteristic polynomial of the order-two generator $S$ modulo three.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{\Jac}
+  {Jacobian variety}{Abelian variety}
+  {The Jacobian of a smooth projective curve, identified with $\Pic^0$.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{U_0}
+  {Inactive column span}{Subspace of $V$}
+  {The span of all generator columns $v_m$ for $m\notin\{i,k\}$, of codimension one in $V$.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{v}
+  {Column vector}{Element of $V$}
+  {An arbitrary vector in $V$ in the quotient map $M\otimes V\to M$, $e\otimes v\mapsto\lambda(v)e$.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{t}
+  {Distinguished line count}{Positive integer}
+  {The number of lines modulo $3$ having exactly two flips outside $N$. The proof shows that $t=1$.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{\PP^1_w}
+  {The w-line}{Projective line}
+  {The projective line with coordinate $w=x^3-27$, parametrizing triples of positions.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{\PP^1}
+  {Projective line}{Algebraic curve}
+  {The projective line $\PP^1$, whose pulled-back fibres are linearly equivalent.}
+  {}{prop:equality}
+\ReaderSymbol{sec:equality}{\Pic^0}
+  {Degree-zero Picard group}{Abelian group}
+  {The group of linear equivalence classes of divisors of degree zero on a smooth projective curve.}
+  {}{prop:equality}
+
+% ---- Scope: Correspondence on X_H (scope:correspondence) ----
+\ReaderSymbol{scope:correspondence}{X}
+  {Genus-one quotient curve}{Smooth projective curve}
+  {Shorthand for the curve $X_H$ parametrizing the four oriented choices of signs on a triple.}
+  {}{scope:correspondence}
+\ReaderSymbol{scope:correspondence}{z}
+  {Oriented sign point}{Point of $X_H$}
+  {A point of $X=X_H$ over the étale open, selecting three of the six signed points of $Y_c$ in a triple.}
+  {}{scope:correspondence}
+\ReaderSymbol{scope:correspondence}{D_z}
+  {Selected triple divisor}{Effective divisor on $Y_c$}
+  {The sum of the three signed points of $Y_c$ selected by the oriented sign assignment $z$.}
+  {}{prop:equality}
+\ReaderSymbol{scope:correspondence}{O}
+  {Base point at infinity}{$K$-point of $Y_c$}
+  {Either $K$-rational point at infinity of the monic quartic $Y_c$, used to map $z\mapsto[D_z-3O]\in\Jac(Y_c)$.}
+  {}{prop:equality}
+\ReaderSymbol{scope:correspondence}{p}
+  {First incidence projection}{Finite morphism to $X$}
+  {The finite projection from the normalized incidence curve in $X\times Y_c$ onto $X$.}
+  {}{prop:equality}
+\ReaderAlias{scope:correspondence}{p}{p_*}
+\ReaderSymbol{scope:correspondence}{q}
+  {Second incidence projection}{Finite morphism to $Y_c$}
+  {The finite projection from the normalized incidence curve in $X\times Y_c$ onto $Y_c$.}
+  {}{prop:equality}
+\ReaderAlias{scope:correspondence}{q}{q_*}
+\ReaderSymbol{scope:correspondence}{A}
+  {Forward correspondence}{Homomorphism $q_*p^*$}
+  {The map $A=q_*p^*$ on divisors and degree-zero classes, sending $z$ to $D_z$.}
+  {}{scope:correspondence}
+\ReaderSymbol{scope:correspondence}{B}
+  {Return correspondence}{Homomorphism $p_*q^*$}
+  {The map $B=p_*q^*$ returning from $Y_c$ to $X$; satisfies $BA(z)=2z+f^*(f(z))$ and $BA=[2]$ on $\Jac(X)$.}
+  {}{scope:correspondence}
+\ReaderSymbol{scope:correspondence}{f}
+  {Degree-four map to the w-line}{Morphism $X\to\PP^1_w$}
+  {The degree-four projection from $X$ to the $w$-line recording the underlying triple.}
+  {}{prop:equality}
+\ReaderSymbol{scope:correspondence}{X_{\overline K}}
+  {Geometric quotient curve}{Curve over $\overline K$}
+  {The base change of $X=X_H$ to the algebraic closure $\overline K$.}
+  {}{prop:equality}
+
+% ---- Section 5: The three ratios (sec:ratios) ----
+\ReaderUse{sec:ratios}{paper-start}{x}
+\ReaderUse{sec:ratios}{sec:intro}{y}
+\ReaderUse{sec:ratios}{sec:intro}{J}
+\ReaderUse{sec:ratios}{sec:intro}{q_a}
+\ReaderAlias{sec:ratios}{q_a}{q_b}
+\ReaderSymbol{sec:ratios}{a}
+  {First rational mark}{Nonzero rational / coprime integer}
+  {The first mark in the pair $q_a(x)q_b(x)$, scaled to a coprime integer with $b$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{b}
+  {Second rational mark}{Nonzero rational / coprime integer}
+  {The second mark in the pair $q_a(x)q_b(x)$, scaled to a coprime integer with $a$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{s}
+  {Sum of marks}{Integer $a+b$}
+  {The sum $s=a+b$ of the coprime integer marks $a,b$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{p}
+  {Product of marks}{Integer $ab$}
+  {The product $p=ab$ of the coprime integer marks $a,b$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{D}
+  {Difference of marks}{Integer $a-b$}
+  {The difference $D=a-b$ of the coprime integer marks $a,b$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{U}
+  {Cubic abscissa}{Coordinate}
+  {Defined by $U=2y+2x^2+sx+2p$, transforming the quartic into $V^2=U(U+D^2)(U-3p)$.}
+  {}{eq:cubic}
+\ReaderSymbol{sec:ratios}{V}
+  {Cubic ordinate}{Coordinate}
+  {Defined by $2V=(4U+3D^2)x+sU$ on the smooth cubic model \eqref{eq:cubic}.}
+  {}{eq:cubic}
+\ReaderSymbol{sec:ratios}{P}
+  {Canonical rational point}{Point on the cubic}
+  {The point $P=(4p,2ps)$ on \eqref{eq:cubic}, image of $(x,y)=(0,p)$.}
+  {}{eq:cubic}
+\ReaderSymbol{sec:ratios}{R}
+  {Arbitrary cubic point}{Point on \eqref{eq:cubic}}
+  {A point with $V(R)\ne0$ in the duplication formula for $U(2R)$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{k}
+  {Even half-difference}{Positive even integer}
+  {When $s=\pm2$, the positive even integer in $a=1+k$, $b=1-k$; $k=2$ gives ratio $-3$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{t}
+  {Squared parameter}{Integer $k^2$}
+  {Defined by $t=k^2$ for even $k>2$, giving $U(2P)=(t-4)^2/4$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{A}
+  {Quadratic cubic coefficient}{Integer}
+  {The coefficient of $U^2$ in $V^2=U(U^2+AU+B)$, equal to $7$ at $s=0$ and $25$ at $k=2$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{B}
+  {Linear cubic coefficient}{Integer}
+  {The coefficient of $U$ in $V^2=U(U^2+AU+B)$, equal to $12$ at $s=0$ and $144$ at $k=2$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{X}
+  {Quartic integer variable}{Positive integer}
+  {First variable in the classical Diophantine equation $X^4+X^2Y^2+Y^4=Z^2$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{Y}
+  {Second quartic variable}{Positive integer}
+  {Second variable in the classical Diophantine equation $X^4+X^2Y^2+Y^4=Z^2$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{Z}
+  {Square root variable}{Positive integer}
+  {Right-hand variable in the classical Diophantine equation $X^4+X^2Y^2+Y^4=Z^2$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{d}
+  {Squarefree descent class}{Divisor of $B$ or $A^2-4B$}
+  {A squarefree divisor of the curve's linear coefficient ($B$ on the original curve or $A^2-4B$ on the dual curve) representing a class in the image of the $2$-isogeny descent map.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{N}
+  {Homogeneous descent ordinate}{Integer}
+  {The integer satisfying the homogeneous space equation $N^2=du^4+Au^2v^2+(B/d)v^4$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{u}
+  {First homogeneous coordinate}{Integer}
+  {Numerator in $U=d(u/v)^2$, coprime to $v$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{v}
+  {Second homogeneous coordinate}{Integer}
+  {Denominator in $U=d(u/v)^2$, coprime to $u$.}
+  {}{prop:rank}
+\ReaderSymbol{sec:ratios}{w}
+  {Half of even u}{Integer}
+  {Defined by $u=2w$ when $u$ is even in the modulo-$8$ obstruction for $(25,144)$.}
+  {}{prop:rank}
+
+% ---- Scope: Knaf-Selder-Spindler coordinates (scope:kss) ----
+\ReaderSymbol{scope:kss}{k}
+  {KSS parameter k}{Rational scalar}
+  {The parameter $k=3s/2$ matching the notation of Knaf, Selder and Spindler \cite[(13)--(14)]{kss}.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{\ell}
+  {KSS parameter l}{Rational scalar}
+  {Equal to $D^2/(2s)$ for $p>0$ and $s/2$ for $p<0$ in the dictionary to \cite[(13)--(14)]{kss}.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{m}
+  {KSS parameter m}{Rational scalar}
+  {Equal to $2p/s$ for $p>0$ and $-2p/s$ for $p<0$ in the dictionary to \cite[(13)--(14)]{kss}.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{X}
+  {KSS abscissa}{Coordinate}
+  {Equal to $U-3p$ for $p>0$ and $U$ for $p<0$ in the dictionary to \cite[(13)--(14)]{kss}.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{Y}
+  {KSS ordinate}{Coordinate}
+  {Equal to $V$ in the dictionary to \cite[(13)--(14)]{kss}.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{P_4}
+  {KSS point for positive p}{Point on the cubic}
+  {The point in \cite{kss} corresponding to $P=(4p,2ps)$ when $p>0$.}
+  {}{prop:rank}
+\ReaderSymbol{scope:kss}{P_6}
+  {KSS point for negative p}{Point on the cubic}
+  {The point in \cite{kss} corresponding to $P=(4p,2ps)$ when $p<0$.}
+  {}{prop:rank}
+
+% ---- Section 6: How many products can one keep? (sec:matching) ----
+\ReaderUse{sec:matching}{paper-start}{x}
+\ReaderUse{sec:matching}{paper-start}{j}
+\ReaderUse{sec:matching}{sec:intro}{J}
+\ReaderUse{sec:matching}{sec:intro}{n}
+\ReaderSymbol{sec:matching}{C}
+  {Product code}{Subspace of $\F_2^n$}
+  {A subspace of $\F_2^n$ (allowing the zero space) representing the chosen products modulo squares, written as the kernel of a full-row-rank binary matrix.}
+  {}{cor:matching}
+\ReaderSymbol{sec:matching}{\nu}
+  {Maximum matching size}{Nonnegative integer}
+  {The size of a largest matching in the graph joining two rational marks whenever their ratio lies in $\{-1,-3,-1/3\}$.}
+  {}{cor:matching}
+
+% ---- Section 7: Quadratic residues at the irreducible factors (sec:residues) ----
+\ReaderUse{sec:residues}{paper-start}{j}
+\ReaderUse{sec:residues}{paper-start}{r}
+\ReaderUse{sec:residues}{sec:intro}{\Q}
+\ReaderUse{sec:residues}{sec:intro}{u}
+\ReaderUse{sec:residues}{sec:intro}{i}
+\ReaderUse{sec:residues}{sec:intro}{a_i}
+\ReaderUse{sec:residues}{sec:intro}{c_i}
+\ReaderUse{sec:residues}{sec:intro}{C}
+\ReaderUse{sec:residues}{sec:intro}{L_j}
+\ReaderUse{sec:residues}{sec:intro}{E_j}
+\ReaderUse{sec:residues}{sec:loss}{\Gal}
+\ReaderSymbol{sec:residues}{p}
+  {Good prime}{Prime number}
+  {A prime modulo which the degree-twelve equation is reduced, avoiding $2$, ramification, bad reduction, poles and zeros.}
+  {}{sec:residues}
+\ReaderSymbol{sec:residues}{d}
+  {Irreducible factor degree}{Positive integer}
+  {The degree of an irreducible factor of the reduced degree-twelve equation over $\F_p$.}
+  {}{sec:residues}
+\ReaderSymbol{sec:residues}{\F_{p^d}}
+  {Finite extension field}{Finite field}
+  {The finite field of $p^d$ elements containing a root of an irreducible factor of degree $d$.}
+  {}{sec:residues}
+\ReaderAlias{sec:residues}{\F_{p^d}}{\F_{p^{te}}}
+\ReaderSymbol{sec:residues}{N_d}
+  {Nonsquare count}{Nonnegative integer}
+  {The count of nonsquares across all irreducible factors of degree $d$, counted once per basis product and factor.}
+  {}{sec:residues}
+\ReaderAlias{sec:residues}{N_d}{N_1}
+\ReaderSymbol{sec:residues}{t}
+  {Triple orbit length}{Positive integer}
+  {The number of triples in one orbit of Frobenius on the four triples.}
+  {}{cor:factors}
+\ReaderSymbol{sec:residues}{\pi}
+  {Return permutation}{Permutation of three roots}
+  {The permutation of the three roots in a triple induced by returning to that triple after $t$ steps of Frobenius.}
+  {}{cor:factors}
+\ReaderSymbol{sec:residues}{z_t}
+  {Generating variable by factor degree}{Indeterminate}
+  {The formal variable $z_d$ ($z_t$ or $z_{2t}$ in the table) tracking the number of nonsquares across irreducible factors of degree $d$.}
+  {}{cor:factors}
+\ReaderAlias{sec:residues}{z_t}{z_{2t}}
+\ReaderSymbol{sec:residues}{e}
+  {Return cycle length}{Element of $\{1,2,3\}$}
+  {The length of a cycle of the return permutation $\pi$, giving an irreducible factor of degree $te$.}
+  {}{cor:factors}

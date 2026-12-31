@@ -30,6 +30,7 @@
 \DeclareMathOperator{\Jac}{Jac}
 \DeclareMathOperator{\Hom}{Hom}
 \newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:\nolinkurl{#1}}}
+\input{reader-annotations}
 \title{When Do Square Roots over Projective\\9-Division Fields Retain Full Degree?}
 \author{Tavis Rudd}
 \date{December 2026}
@@ -50,7 +51,7 @@ the minimum genus of a quotient detecting a degree drop is \(\delta-1\). Over a 
 case to rational points on explicit quartics and their twists.
 \end{abstract}
 
-\section{Twelve roots and eight signs}
+\section{Twelve roots and eight signs}\label{sec:intro}\ReaderFocus{thm:rational}
 Consider the twelve roots of
 \[
              x^3(x^3-24)^3=j(x^3-27).
@@ -85,7 +86,7 @@ points. Why should this settle the question? An extra square could
 appear over the splitting field, or several radicals could satisfy a
 relation with no individual radicand a square.
 
-\subsection{Which products retain full degree?}
+\subsection{Which products retain full degree?}\label{subsec:products}\ReaderCites{maier}
 Fix a number field \(K\). Write
 \[
  w=x^3-27,\qquad J(x)=\frac{(w+27)(w+3)^3}{w},
@@ -128,7 +129,7 @@ both of the following hold for the standard coordinate vectors \(e_i\).
 \end{enumerate}
 In particular, for positive rational marks the criterion is
 \(\delta\ge3\).
-\end{theorem}
+\end{theorem}\uses{thm:pairs,prop:rank}\ReaderPlate{5}\ReaderInteractive{ratios}
 
 The second test runs through the whole space. For instance the
 products indexed by \(1110\) and \(1101\) together give \(0011\).
@@ -145,14 +146,14 @@ least one of the curves
              Y'_c:\ y^2=-3F_c(x).
 \]
 We take smooth projective models.
-\end{theorem}
+\end{theorem}\uses{eq:word-radical,lem:modular,lem:loss,thm:genus,prop:equality}\ReaderCites{faltings}
 
 The first curve has two rational points at infinity. For the second
 one must check solubility as well as the rank of the Jacobian. The
 twist enters because each triple of roots gives cube roots of unity
 by taking ratios. Thus \(\sqrt{-3}\in L_j\).
 
-\subsection{Where an extra relation can hide}
+\subsection{Where an extra relation can hide}\label{subsec:hidden}\ReaderCites{hw,krumm,exceptional}
 Hilbert irreducibility leaves a thin exceptional set, which may be
 infinite. To decide finiteness we use the method of intermediate
 covers, as in Hajir and Wong \cite[Proposition~1]{hw} and Krumm
@@ -189,7 +190,7 @@ given marks and how often their values are squares modulo primes.
 
 \input{geometry}
 
-\section{The three ratios}
+\section{The three ratios}\label{sec:ratios}\ReaderFocus{prop:rank}
 
 For a pair of rational marks the twisted curve has no real point.
 Each quadratic is positive on the real line, and at infinity the
@@ -200,7 +201,7 @@ when the untwisted curve has positive rank.
 Let \(a,b\) be distinct nonzero rational numbers. The smooth completion
 of \(y^2=q_a(x)q_b(x)\) has rank zero precisely when
 \(a/b\in\{-1,-3,-1/3\}\).
-\end{proposition}
+\end{proposition}\ReaderPlate{2}\ReaderCites{kss,lutz,zelator,cremona}
 
 \begin{proof}
 Scaling \(a,b,x,y\) with weights \(1,1,1,2\) lets us take \(a,b\)
@@ -224,7 +225,7 @@ from \(U,V\) on a dense open set. Since \(D^2+3p=a^2+ab+b^2>0\)
 and \(pD\ne0\), the cubic is smooth. The change of coordinates
 therefore identifies the smooth projective models.
 
-The same point occurs in the study of four squares in arithmetic
+\ReaderScope{scope:kss}{Knaf--Selder--Spindler coordinates}The same point occurs in the study of four squares in arithmetic
 progressions. For \(s\ne0\) take \(s>0\) by simultaneous negation
 if necessary. In the notation of Knaf, Selder and Spindler
 \cite[(13)--(14)]{kss}, take \(k=3s/2\) and \(Y=V\). Then
@@ -238,7 +239,7 @@ if necessary. In the notation of Knaf, Selder and Spindler
 \]
 One can clear denominators by scaling \(k,\ell,m\) together
 and \(X,Y\) with weights two and three. Here we can test the
-order of this point directly for the entire family.
+order of this point directly for the entire family.\ReaderScopeEnd
 
 \emph{When can \(P\) be torsion?} Assume \(s\ne0\). For \(V(R)\ne0\)
 the tangent formula gives
@@ -330,7 +331,7 @@ gives \(U(2P)=1225/144\). For \(b=-1\) the first descent gives rank
 zero, and the genus-one analysis rules out an infinite source of
 hidden relations.
 
-\section{How many products can one keep?}
+\section{How many products can one keep?}\label{sec:matching}\ReaderFocus{cor:matching}
 
 \begin{corollary}\label{cor:matching}
 Join two rational marks by an edge if their ratio is \(-1,-3\)
@@ -340,7 +341,7 @@ allowing the zero space, is
 \[
                 n-\lceil\log_2(n-\nu+1)\rceil.
 \]
-\end{corollary}
+\end{corollary}\uses{thm:rational}
 \begin{proof}
 Write \(C\) as the kernel of a binary matrix of full row rank.
 By Theorem~\ref{thm:rational} no column may vanish, and equal columns
@@ -357,7 +358,7 @@ three opposite pairs allow four. One can choose such pairs successively
 since \(J(x)\) and \(J(-x)\) are distinct nonconstant functions, so
 each step excludes only finitely many rational choices.
 
-\section{Quadratic residues at the irreducible factors}
+\section{Quadratic residues at the irreducible factors}\label{sec:residues}\ReaderFocus{cor:factors}
 
 Fix a rational \(j\) of full relative degree and a basis of \(C\).
 Reduce the degree-twelve equation modulo a prime \(p\), omitting
@@ -385,7 +386,7 @@ to the power \(r\).
 \bottomrule
 \end{array}
 \]
-\end{corollary}
+\end{corollary}\uses{eq:triple,lem:signs}
 
 \begin{proof}
 Label the square roots in each triple so that their product is
